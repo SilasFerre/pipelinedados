@@ -1,0 +1,4 @@
+dag_id: fb
+schedule_interval: "@daily"
+catchup: false
+input: "'META'"

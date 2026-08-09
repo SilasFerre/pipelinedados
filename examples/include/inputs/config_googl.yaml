@@ -1,0 +1,4 @@
+dag_id: googl
+schedule_interval: "@hourly"
+catchup: false
+input: "'GOOGL'"
