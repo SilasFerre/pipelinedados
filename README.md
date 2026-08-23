@@ -12,7 +12,7 @@ Automatizar a criação de pipelines de ETL e Machine Learning sem a necessidade
 
 ## Exemplo da Estrutura do Projeto
 
-\`\`\`plaintext
+```plaintext
 ├── dags/                       # DAGs geradas automaticamente pelo script
 ├── include/
 │   ├── inputs/                 # Arquivos de configuração (.yaml)
@@ -24,4 +24,3 @@ Automatizar a criação de pipelines de ETL e Machine Learning sem a necessidade
 │       └── dag_generator.py
 ├── docker-compose.yaml         # Configuração do ambiente Airflow em Docker
 └── README.md                   # Documentação do projeto
-\`\`\`
