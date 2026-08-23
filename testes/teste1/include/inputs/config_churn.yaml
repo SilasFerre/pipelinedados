@@ -1,0 +1,6 @@
+model_name: predicao_churn
+schedule: "@monthly"
+model_type: Random_Forest
+epochs: 100
+min_accuracy: 0.85
+features: "['idade_usuario', 'frequencia_log_in']"

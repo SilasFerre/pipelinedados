@@ -1,0 +1,6 @@
+model_name: deteccao_fraude
+schedule: "@weekly"
+model_type: XGBoost
+epochs: 300
+min_accuracy: 0.92
+features: "['valor_transacao', 'qtd_transacao']"

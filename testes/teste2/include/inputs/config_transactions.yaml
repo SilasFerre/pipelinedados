@@ -1,0 +1,6 @@
+table_name: transacoes
+schedule: "*/15 * * * *"
+catchup: false
+environment: production
+source_db: vendas_prod
+s3_bucket: data_lake_bronze_prod

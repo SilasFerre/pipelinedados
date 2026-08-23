@@ -1,0 +1,6 @@
+table_name: usuarios
+schedule: "@daily"
+catchup: false
+environment: production
+source_db: vendas_prod
+s3_bucket: data_lake_bronze_prod
